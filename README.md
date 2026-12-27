@@ -1,4 +1,4 @@
-# SentinelRAG
+# SentinelRAG: Multi-Tenant Enterprise RAG Platform
 
 > **Multi-tenant, RBAC-aware, evaluation-driven enterprise RAG platform.**
 > Production-shaped: Postgres + pgvector retrieval, layered hallucination
@@ -247,3 +247,10 @@ These rules are encoded in AGENTS.md and tested where possible:
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Related projects
+
+- [Vector database course](https://github.com/anandtopu/getting_started_with_vector_databases): embeddings, semantic search and RAG
+- [AgentLens](https://github.com/anandtopu/Teloscope): observability for AI agents
+- [MockAgents](https://github.com/mockagents/mockagents): mock LLM, MCP and A2A services to test agents offline
+- [LangChain course](https://github.com/anandtopu/getting_started_with_langchain): chains, RAG, agents and memory
